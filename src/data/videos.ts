@@ -96,3 +96,19 @@ export const duracaoISO = (s: number) => {
   const r = Math.round(s % 60);
   return `PT${m ? `${m}M` : ''}${r}S`;
 };
+
+// Vídeos do YouTube (de outros canais, abertos num player embutido). O id é o código depois de youtu.be/.
+// Para adicionar: inclua um item na lista. A miniatura vem do próprio YouTube.
+export interface VideoYoutube {
+  id: string;
+  titulo: string;
+  canal: string;
+  descricao: string;
+}
+
+export const videosYoutube: VideoYoutube[] = [
+  { id: 'piv-5vrI36Q', titulo: 'Umbanda por Matta e Silva', canal: 'Umbanda Sem Invencionices', descricao: 'Vídeo sobre a Umbanda segundo W. W. da Matta e Silva, fundador da Umbanda Esotérica.' },
+  { id: 'iEbRBtIyl28', titulo: 'W. W. da Matta e Silva e a Umbanda Esotérica', canal: 'B-Rulless', descricao: 'Vídeo sobre a vida e a obra de Matta e Silva e a Umbanda Esotérica.' },
+  { id: 'WB4zhgd6gp4', titulo: 'Abertura de Itacuruçá', canal: 'umbandadobrasil', descricao: 'Abertura de Itacuruçá, vídeo do canal umbandadobrasil.' },
+  { id: 'khLfhhdGdqg', titulo: 'Itacuruçá 18/01/1980', canal: 'umbandadobrasil', descricao: 'Registro de Itacuruçá de 18 de janeiro de 1980, do canal umbandadobrasil.' },
+];

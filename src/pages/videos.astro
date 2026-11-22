@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import VideoCards from '../components/VideoCards.astro';
+import YoutubeCards from '../components/YoutubeCards.astro';
 import Chamada from '../components/Chamada.astro';
 import { site } from '../config/site';
 import { videos, duracaoISO } from '../data/videos';
@@ -50,6 +51,12 @@ const schema = videos.map((v) => ({
   <section class="pb-20 md:pb-28">
     <div class="wrap">
       <VideoCards local="pagina_videos" />
+      <div class="mt-20 md:mt-28">
+        <p class="eyebrow">No YouTube</p>
+        <h2 class="mt-3 text-3xl md:text-5xl text-anil-escuro">Para assistir e estudar</h2>
+        <p class="mt-5 max-w-2xl text-lg text-tinta-suave">Vídeos de outros canais do YouTube sobre Matta e Silva e a Umbanda Esotérica. Toque para assistir aqui mesmo.</p>
+        <div class="mt-10"><YoutubeCards local="pagina_videos_youtube" /></div>
+      </div>
       <p class="mt-14 text-tinta-suave">Mais vídeos no Instagram <a href={site.redes.instagram} target="_blank" rel="noopener" class="text-anil font-semibold underline">{site.redes.instagramUser}</a>.</p>
     </div>
   </section>
