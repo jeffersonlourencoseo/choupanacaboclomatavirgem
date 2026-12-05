@@ -1,7 +1,7 @@
 ---
 titulo: "Gira de Umbanda: o que é e como funciona o ritual"
 descricao: O que é uma gira de Umbanda, o papel dos pontos e da defumação, as sete posições rituais de Matta e Silva e como participar de uma gira em Nova Iguaçu.
-data: 2026-12-04
+data: 2026-11-18
 atualizado: 2026-12-05
 categoria: Giras e rituais
 capa: ../../assets/fotos/salao-noite.jpg

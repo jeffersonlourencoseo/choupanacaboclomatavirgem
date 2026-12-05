@@ -1,7 +1,7 @@
 ---
 titulo: "Consulta espiritual gratuita na Umbanda: como funciona"
 descricao: Como funciona a consulta espiritual gratuita na Umbanda, quem atende, como se preparar, quais cuidados tomar e quando participar da gira em Nova Iguaçu.
-data: 2026-12-04
+data: 2026-11-25
 atualizado: 2026-12-05
 categoria: Giras e rituais
 capa: ../../assets/fotos/foto-1.jpg
