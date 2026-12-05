@@ -20,6 +20,8 @@ import exuGuardiao from '../assets/fotos/cartazes/exu-guardiao-agente-executor.j
 import exuLeis from '../assets/fotos/cartazes/exu-guarda-das-leis.jpg';
 import grafia from '../assets/fotos/cartazes/grafia-raiz-de-guine.jpg';
 import pontoPrata from '../assets/fotos/cartazes/ponto-riscado-prata.jpg';
+import pontoNome from '../assets/fotos/cartazes/ponto-riscado-nome-da-casa.jpg';
+import chakras from '../assets/fotos/cartazes/painel-chakras-orixas.jpg';
 
 // Formato na grade: 'grande' (8 de 12 colunas), 'alta' (4 colunas, vertical) ou 'meia' (6 colunas)
 export type Formato = 'grande' | 'alta' | 'meia';
@@ -51,4 +53,6 @@ export const cartazes: Cartaz[] = [
   { src: exuLeis, titulo: 'Exu: a Guarda das Leis Divinas', alt: 'Cartaz Exu: Guardião, Agente, Executor, com o atributo de Exu, a guarda das leis divinas' },
   { src: grafia, titulo: 'Grafia da Raiz de Guiné', alt: 'Cartaz Grafia da Raiz de Guiné, Umbanda Esotérica: a grafia é escrita sagrada, a lei de pemba' },
   { src: pontoPrata, titulo: 'O ponto riscado em prata', alt: 'Pingente de prata com o ponto riscado da Choupana sobre tecido preto e vermelho' },
+  { src: chakras, titulo: 'Chakras principais e os Orixás', alt: 'Painel T.F.Luz dos chakras principais e suas correspondências vibratórias: Orixalá no coronário, Yemanjá no frontal, Yori no laríngeo, Xangô no cardíaco, Ogum no solar, Oxóssi no esplênico e Yorimá no básico' },
+  { src: pontoNome, titulo: 'O ponto riscado da Choupana', alt: 'Ponto riscado em azul dentro de um círculo com folhagens e o nome Choupana do Caboclo Mata Virgem' },
 ];
