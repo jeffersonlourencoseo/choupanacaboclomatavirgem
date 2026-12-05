@@ -50,7 +50,7 @@ Title e description no tamanho certo, canonical, Open Graph e Twitter Card, sche
 
 ## Pendências com a casa
 
-1. **Domínio**: provisório `matavirgem.vercel.app`. Ao ter o domínio próprio, trocar em `src/config/site.ts`, `astro.config.mjs`, `public/robots.txt` e `public/llms.txt`.
+1. **Domínio**: `https://www.choupanamatavirgem.com.br` (o domínio sem www redireciona). Se mudar, trocar em `src/config/site.ts`, `astro.config.mjs`, `public/robots.txt` e `public/llms.txt`.
 2. **Endereço**: o Google diz R. Mercúrio, 70 (Lagoinha); a bio do Instagram diz Rua Netuno, 61 (Vila Olímpio 2). O site usa o do Google.
 3. **Giras**: calendário informado pela casa em 11/11/2026 (ver seção Calendário).
 4. **Doações**: confirmadas pela descrição do Perfil no Google.

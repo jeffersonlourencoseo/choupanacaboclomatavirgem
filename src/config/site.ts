@@ -2,8 +2,8 @@
 // Itens marcados com "CONFIRMAR" vieram de fontes públicas e precisam do ok da casa.
 
 export const site = {
-  // Domínio provisório da Vercel. Ao ter o domínio próprio, trocar aqui, em astro.config.mjs, public/robots.txt e public/llms.txt.
-  url: 'https://matavirgem.vercel.app',
+  // Domínio oficial. Se mudar, trocar também em astro.config.mjs, public/robots.txt e public/llms.txt.
+  url: 'https://www.choupanamatavirgem.com.br',
   nome: 'Choupana do Caboclo Mata Virgem',
   nomeCurto: 'Choupana',
   tipo: 'Templo de Umbanda',

@@ -3,9 +3,9 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-// Domínio provisório da Vercel (igual ao src/config/site.ts)
+// Domínio oficial (igual ao src/config/site.ts)
 export default defineConfig({
-  site: 'https://matavirgem.vercel.app',
+  site: 'https://www.choupanamatavirgem.com.br',
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [
