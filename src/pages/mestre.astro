@@ -1,0 +1,87 @@
+---
+import { Image, getImage } from 'astro:assets';
+import foto from '../assets/fotos/mestre-abayratan.jpg';
+import conga from '../assets/fotos/foto-3.jpg';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Chamada from '../components/Chamada.astro';
+import { site } from '../config/site';
+
+const { mestre } = site;
+const retratoAlt = `${mestre.nome} de roupa branca bordada com pontos riscados e guia de contas azuis, diante de quadros com pontos riscados`;
+const og = await getImage({ src: foto, width: 780, height: 410, fit: 'cover', position: 'center', format: 'jpg' });
+const schema = [
+  {
+    '@type': 'ProfilePage',
+    '@id': `${site.url}/mestre/#perfil`,
+    url: `${site.url}/mestre/`,
+    inLanguage: 'pt-BR',
+    mainEntity: { '@id': `${site.url}/#mestre` },
+    primaryImageOfPage: `${site.url}/img/mestre-abayratan.jpg`,
+  },
+];
+---
+<Base
+  title="Mestre “Abayratan” Jorge Miguel | Choupana, Nova Iguaçu"
+  description="Conheça o Mestre “Abayratan” Jorge Miguel: 42 anos de religião e à frente da Choupana do Caboclo Mata Virgem, templo de Umbanda em Nova Iguaçu (RJ)."
+  breadcrumbs={[{ name: 'A casa', path: '/a-casa/' }, { name: 'O Mestre', path: '/mestre/' }]}
+  schema={schema}
+  ogImage={og.src}
+>
+  <PageHero
+    crumb="O Mestre"
+    eyebrow={mestre.funcao}
+    titulo={mestre.nome}
+    lead={`Uma vida dedicada à Umbanda: são ${mestre.anosReligiao} anos de religião, de fé firmada e de porta aberta a quem chega à ${site.nome}, em ${site.endereco.bairro}, ${site.endereco.cidade}.`}
+    imagem={foto}
+    alt={retratoAlt}
+    retrato
+  />
+
+  <section class="pb-20 md:pb-28">
+    <div class="wrap grid gap-12 lg:grid-cols-12">
+      <aside class="lg:col-span-4 order-2 lg:order-1">
+        <dl class="lg:sticky lg:top-28 rounded-3xl bg-cal-2 ring-1 ring-linha p-7 space-y-5">
+          <div><dt class="eyebrow">Nome</dt><dd class="mt-1 font-display text-xl">{mestre.nomeCompleto}</dd></div>
+          <div><dt class="eyebrow">Tempo de religião</dt><dd class="mt-1 font-display text-xl">{mestre.anosReligiao} anos</dd></div>
+          <div><dt class="eyebrow">Casa</dt><dd class="mt-1 font-display text-xl">{site.nome}, fundada em {site.fundacao.texto}</dd></div>
+          <div><dt class="eyebrow">À frente da casa</dt><dd class="mt-1 font-display text-xl">Desde a fundação, em 2012</dd></div>
+          <div><dt class="eyebrow">Vertente</dt><dd class="mt-1 font-display text-xl">{site.vertente}</dd></div>
+          <div><dt class="eyebrow">Filiação da casa</dt><dd class="mt-1 font-display text-xl"><a href={site.filiacao.instagram} target="_blank" rel="noopener" class="hover:text-anil">{site.filiacao.nome}</a></dd></div>
+        </dl>
+      </aside>
+
+      <article class="lg:col-span-8 order-1 lg:order-2 prose-casa text-lg text-tinta-suave max-w-3xl">
+        <h2 class="!mt-0">Mais de quatro décadas de caminhada</h2>
+        <p>Há quem conheça a Umbanda pelos livros, e há quem a conheça pelo chão do terreiro, gira após gira, ano após ano. O <strong class="text-tinta">{mestre.nome}</strong> traz consigo {mestre.anosReligiao} anos de religião: mais de quatro décadas em que a fé deixou de ser apenas uma escolha para se tornar um modo de viver e de servir.</p>
+        <p>É um tempo que não se improvisa. Ele atravessa muitas noites de trabalho, muitos pontos cantados e muitas pessoas que chegaram em busca de uma palavra, de um passe ou simplesmente de um lugar onde pudessem ser ouvidas.</p>
+
+        <h2>A Choupana, uma morada de portas abertas</h2>
+        <p>Em {site.fundacao.texto}, nasceu a {site.nome}. Nos pontos de Umbanda, a choupana é a morada simples do caboclo na mata: abrigo para quem está cansado, sombra para quem vem de longe. É essa casa, regida pelo <strong class="text-tinta">{site.regente}</strong>, que o Mestre conduz desde a sua criação, em {site.endereco.bairro}, {site.endereco.cidade}. Desde o primeiro dia, é ele quem está à frente dos trabalhos.</p>
+        <p>Sobre o chão de areia do terreiro, diante do congá, a casa se reúne em torno do que a Umbanda tem de mais bonito: a caridade. Nas giras abertas, passes e consultas com as entidades são gratuitos.</p>
+
+        <figure class="!my-12">
+          <Image src={conga} alt="Congá da Choupana à luz do dia, com o arco amarelo, a cruz e o altar coberto de branco sobre o chão de areia" widths={[640, 1024, 1400]} sizes="(min-width: 1024px) 760px, 100vw" class="w-full rounded-3xl" />
+          <figcaption class="mt-3 text-sm">O congá da Choupana, onde os trabalhos da casa acontecem.</figcaption>
+        </figure>
+
+        <h2>O que o Mestre faz na casa</h2>
+        <h3>Giras</h3>
+        <p>É o Mestre quem conduz as giras. Entre pontos cantados, defumação e a firmeza da corrente de médiuns, a casa abre seus trabalhos com Caboclos, Pais Velhos, Crianças e Exu, cada linha com seu jeito de acolher e orientar. Veja o <a href="/giras/">calendário das giras abertas</a>.</p>
+        <h3>Atendimentos</h3>
+        <p>Cada pessoa chega com a própria história: uma aflição, uma dúvida, um agradecimento ou a vontade de conhecer a religião. Nos atendimentos, o Mestre recebe quem procura a Choupana com atenção e respeito ao momento de cada um.</p>
+        <h3>Consultas</h3>
+        <p>A consulta é um momento de escuta e de orientação espiritual. Para saber como funciona e quando é possível ser atendido, <a href="/contato/">fale com a casa</a>.</p>
+
+        <h2>A raiz que sustenta o trabalho</h2>
+        <p>Árvore firme é árvore de raiz funda. A Choupana segue a <strong class="text-tinta">{site.vertente}</strong> e é filiada ao <a href={site.filiacao.instagram} target="_blank" rel="noopener">{site.filiacao.nome}</a>. Os fundamentos dessa raiz estão presentes no congá, nos pontos riscados e na forma de conduzir as giras, com disciplina, estudo e respeito à tradição.</p>
+
+        <h2>Amor e respeito no acolhimento</h2>
+        <blockquote><p>O Mestre cuida de todos “com muito amor e respeito”, como contou uma frequentadora no Google.</p></blockquote>
+        <p>Quem vem pela primeira vez não precisa saber os nomes, os cantos ou os rituais. Basta chegar com o coração aberto. A Choupana acolhe todas as pessoas, inclusive a comunidade LGBTQIA+. Antes da visita, leia o <a href="/primeira-visita/">guia da primeira visita</a> e conheça <a href="/a-casa/">a história do nome da casa</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <Chamada local="mestre_chamada" />
+</Base>

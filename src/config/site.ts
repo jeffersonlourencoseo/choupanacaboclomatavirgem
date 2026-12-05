@@ -14,7 +14,11 @@ export const site = {
     nome: 'Mestre “Abayratan” Jorge Miguel',
     nomeCompleto: 'Jorge Miguel',
     funcao: 'Mestre da casa',
+    // Fonte: a casa (05/12/2026).
+    anosReligiao: 42,
   },
+  // Fonte: a casa (05/12/2026).
+  fundacao: { iso: '2012-05-27', texto: '27 de maio de 2012' },
   // Fonte: bio do Instagram ("Casa filiada a @tfluz.pe") e resumo do Google.
   filiacao: {
     nome: 'Templo Filhos da Luz',

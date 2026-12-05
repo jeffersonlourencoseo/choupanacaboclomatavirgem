@@ -9,8 +9,10 @@ interface Props {
   crumb: string;
   imagem?: ImageMetadata;
   alt?: string;
+  /** Foto em pé (pessoa): proporção 3:4 em vez de 4:3 */
+  retrato?: boolean;
 }
-const { eyebrow, titulo, lead, crumb, imagem, alt = '' } = Astro.props;
+const { eyebrow, titulo, lead, crumb, imagem, alt = '', retrato = false } = Astro.props;
 ---
 <section class="pt-10 md:pt-16 pb-14 md:pb-20">
   <div class="wrap">
@@ -21,7 +23,7 @@ const { eyebrow, titulo, lead, crumb, imagem, alt = '' } = Astro.props;
         <li aria-current="page" class="text-tinta">{crumb}</li>
       </ol>
     </nav>
-    <div class="mt-10 grid gap-10 lg:grid-cols-12 items-end">
+    <div class:list={["mt-10 grid gap-10 lg:grid-cols-12", retrato ? "items-center" : "items-end"]}>
       <div class:list={[imagem ? 'lg:col-span-7' : 'lg:col-span-9']}>
         <p class="eyebrow">{eyebrow}</p>
         <h1 class="mt-4 text-[2.6rem] sm:text-5xl md:text-6xl lg:text-[4.4rem] text-anil-escuro">{titulo}</h1>
@@ -29,7 +31,7 @@ const { eyebrow, titulo, lead, crumb, imagem, alt = '' } = Astro.props;
       </div>
       {imagem && (
         <div class="lg:col-span-5">
-          <Image src={imagem} alt={alt} widths={[480, 800, 1200]} sizes="(min-width: 1024px) 460px, 100vw" loading="eager" fetchpriority="high" class="w-full rounded-3xl aspect-[4/3] object-cover" />
+          <Image src={imagem} alt={alt} widths={[480, 800, 1200]} sizes="(min-width: 1024px) 460px, 100vw" loading="eager" fetchpriority="high" class:list={['w-full rounded-3xl object-cover', retrato ? 'aspect-[3/4] max-w-md mx-auto' : 'aspect-[4/3]']} />
         </div>
       )}
     </div>
