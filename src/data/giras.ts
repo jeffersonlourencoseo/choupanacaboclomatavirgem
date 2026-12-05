@@ -1,7 +1,7 @@
 // Calendário das giras abertas (informado pela casa em 11/11/2026).
 // Para mudar: edite as datas avulsas ou a sequência abaixo. Horário: 18h às 21h.
 
-const datasAvulsas = ['2026-11-18', '2026-12-02']; // quartas-feiras
+const datasAvulsas = ['2026-11-18', '2026-12-02', '2026-12-12', '2026-12-19']; // 18/11 e 02/12 quartas; 12/12 e 19/12 sábados
 
 // A partir de 23/01/2027: sábados, de 14 em 14 dias, até dezembro de 2027
 const inicioSequencia = '2027-01-23';

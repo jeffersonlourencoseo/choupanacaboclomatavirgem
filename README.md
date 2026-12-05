@@ -30,7 +30,7 @@ O post entra automaticamente na listagem `/blog/`, na home ("Palavras da mata"),
 
 ## Calendário de giras
 
-As datas ficam em `src/data/giras.ts`: duas datas avulsas (quartas 18/11 e 02/12/2026) e a sequência de sábados de 14 em 14 dias, de 23/01/2027 até 31/12/2027. A próxima gira aparece sozinha na home, na página Giras e no calendário (`/giras/#calendario`), e cada data futura vira um evento no schema. Para 2028, basta mudar `fimSequencia`.
+As datas ficam em `src/data/giras.ts`: datas avulsas (quartas 18/11 e 02/12 e sábados 12/12 e 19/12/2026) e a sequência de sábados de 14 em 14 dias, de 23/01/2027 até 31/12/2027. A próxima gira aparece sozinha na home, na página Giras e no calendário (`/giras/#calendario`), e cada data futura vira um evento no schema. Para 2028, basta mudar `fimSequencia`.
 
 Datas para confirmar com a casa: 06/02/2027 (sábado de Carnaval), 01/05/2027 (Dia do Trabalho) e 25/12/2027 (Natal).
 
