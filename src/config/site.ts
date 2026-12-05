@@ -2,7 +2,7 @@
 // Itens marcados com "CONFIRMAR" vieram de fontes públicas e precisam do ok da casa.
 
 export const site = {
-  // Domínio oficial. Se mudar, trocar também em astro.config.mjs, public/robots.txt e public/llms.txt.
+  // Domínio oficial. Se mudar, trocar também em astro.config.mjs e public/robots.txt.
   url: 'https://www.choupanamatavirgem.com.br',
   nome: 'Choupana do Caboclo Mata Virgem',
   nomeCurto: 'Choupana',

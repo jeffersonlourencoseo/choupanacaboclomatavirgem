@@ -30,7 +30,7 @@ O post entra automaticamente na listagem `/blog/`, na home ("Palavras da mata"),
 
 ## Calendário de giras
 
-As datas ficam em `src/data/giras.ts`: datas avulsas (quartas 18/11 e 02/12 e sábados 12/12 e 19/12/2026) e a sequência de sábados de 14 em 14 dias, de 23/01/2027 até 31/12/2027. A próxima gira aparece sozinha na home, na página Giras e no calendário (`/giras/#calendario`), e cada data futura vira um evento no schema. Para 2028, basta mudar `fimSequencia`.
+O `/llms.txt` lista as próximas giras e é recalculado a cada publicação. As datas ficam em `src/data/giras.ts`: datas avulsas (quartas 18/11 e 02/12 e sábados 12/12 e 19/12/2026) e a sequência de sábados de 14 em 14 dias, de 23/01/2027 até 31/12/2027. A próxima gira aparece sozinha na home, na página Giras e no calendário (`/giras/#calendario`), e cada data futura vira um evento no schema. Para 2028, basta mudar `fimSequencia`.
 
 Datas para confirmar com a casa: 06/02/2027 (sábado de Carnaval), 01/05/2027 (Dia do Trabalho) e 25/12/2027 (Natal).
 
@@ -50,8 +50,8 @@ Title e description no tamanho certo, canonical, Open Graph e Twitter Card, sche
 
 ## Pendências com a casa
 
-1. **Domínio**: `https://www.choupanamatavirgem.com.br` (o domínio sem www redireciona). Se mudar, trocar em `src/config/site.ts`, `astro.config.mjs`, `public/robots.txt` e `public/llms.txt`.
-2. **Endereço**: o Google diz R. Mercúrio, 70 (Lagoinha); a bio do Instagram diz Rua Netuno, 61 (Vila Olímpio 2). O site usa o do Google.
+1. **Domínio**: `https://www.choupanamatavirgem.com.br` (o domínio sem www redireciona). Se mudar, trocar em `src/config/site.ts`, `astro.config.mjs` e `public/robots.txt` (o `/llms.txt` é gerado de `src/pages/llms.txt.ts`).
+2. **Endereço**: confirmado em 05/12/2026: R. Mercúrio, 70 (Lagoinha). Falta corrigir a bio do Instagram, que diz Rua Netuno, 61.
 3. **Giras**: calendário informado pela casa em 11/11/2026 (ver seção Calendário).
 4. **Doações**: confirmadas pela descrição do Perfil no Google.
 5. **Textos doutrinários** (linhas, Raiz de Guiné, Caboclo Mata Virgem como caboclo de Oxóssi): pedir para o Mestre “Abayratan” Jorge Miguel revisar.
