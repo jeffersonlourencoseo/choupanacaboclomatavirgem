@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site, whatsappLink } from '../config/site';
+---
+<Base
+  title="Política editorial do blog | Choupana"
+  description="Como os textos sobre Umbanda do site da Choupana do Caboclo Mata Virgem são pesquisados, quais fontes usamos, como indicamos revisão e como pedir correções."
+  breadcrumbs={[{ name: 'Política editorial', path: '/politica-editorial/' }]}
+>
+  <PageHero crumb="Política editorial" eyebrow="Transparência" titulo="Como escrevemos sobre Umbanda" lead="O que você pode esperar dos textos deste site: de onde vêm as informações, quais são os limites e como pedir uma correção." />
+  <section class="pb-24">
+    <div class="wrap">
+      <article class="prose-casa text-lg text-tinta-suave max-w-3xl">
+        <h2 class="!mt-0">Quem publica</h2>
+        <p>Os textos são publicados pela {site.nome}, em {site.endereco.bairro}, {site.endereco.cidade}. Conheça <a href="/a-casa/">a casa</a> e o <a href="/mestre/">Mestre “Abayratan” Jorge Miguel</a>.</p>
+        <h2>Qual linha seguimos</h2>
+        <p>A casa segue a {site.vertente}. Nos assuntos de fundamento, a referência principal é a obra de W. W. da Matta e Silva. A Umbanda é plural: quando um ponto varia entre escolas e terreiros, procuramos dizer isso no texto.</p>
+        <h2>Fontes</h2>
+        <ul>
+          <li>Livros de referência, com a página indicada sempre que possível.</li>
+          <li>Pesquisas acadêmicas e legislação oficial, com link.</li>
+          <li>Informações da própria casa, como endereço, giras e atendimento.</li>
+        </ul>
+        <p>As bibliografias aparecem no fim de cada artigo. Não reproduzimos letras de pontos cantados nem trechos longos de obras protegidas.</p>
+        <h2>Autoria e revisão</h2>
+        <p>Os artigos são assinados pela casa. A pesquisa e a redação contam com apoio de ferramentas de inteligência artificial. O nome de quem revisou e a data da revisão só aparecem no artigo quando essa revisão aconteceu.</p>
+        <h2>Saúde e bem-estar</h2>
+        <p>O cuidado espiritual não substitui médico, psicólogo ou outro profissional. Os textos não prometem cura nem resultado e não indicam que alguém interrompa um tratamento.</p>
+        <h2>Correções</h2>
+        <p>Encontrou um erro ou uma informação desatualizada? Escreva pelo WhatsApp <a href={whatsappLink()} target="_blank" rel="noopener" data-evento="clique_whatsapp" data-local="politica_editorial">{site.telefone}</a>. Quando um artigo é alterado de forma relevante, a data de atualização aparece no topo.</p>
+        <p class="text-sm">Atualizada em dezembro de 2026.</p>
+      </article>
+    </div>
+  </section>
+</Base>

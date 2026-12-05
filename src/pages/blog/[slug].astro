@@ -15,11 +15,15 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { post, todos } = Astro.props;
-const { titulo, descricao, data, atualizado, categoria, capa, capaAlt, autor } = post.data;
+const { titulo, descricao, data, atualizado, categoria, capa, capaAlt, autor, revisor, revisadoEm, faq } = post.data;
 const { Content, headings } = await render(post);
 const url = `${site.url}/blog/${post.id}/`;
 const minutos = minutosLeitura(post.body);
-const indice = headings.filter((h) => h.depth === 2);
+const indice = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text }));
+if (faq.length) {
+  const fontes = indice.findIndex((h) => h.text === 'Fontes');
+  indice.splice(fontes < 0 ? indice.length : fontes, 0, { slug: 'perguntas-frequentes', text: 'Perguntas frequentes' });
+}
 
 const og = await getImage({ src: capa ?? capaPadrao, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 
@@ -56,6 +60,7 @@ const schema = [
   ogImage={og.src}
   breadcrumbs={[{ name: 'Blog', path: '/blog/' }, { name: titulo, path: `/blog/${post.id}/` }]}
   schema={schema}
+  faq={faq.length ? faq : undefined}
 >
   <meta slot="head" property="article:published_time" content={data.toISOString()} />
   <meta slot="head" property="article:section" content={categoria} />
@@ -77,10 +82,15 @@ const schema = [
           <h1 class="mt-4 text-[2.4rem] sm:text-5xl md:text-6xl text-anil-escuro">{titulo}</h1>
           <p class="mt-6 text-lg md:text-xl text-tinta-suave max-w-3xl">{descricao}</p>
           <p class="mt-6 text-sm text-tinta-suave">
-            Por <span class="font-semibold text-tinta">{autor}</span>{' · '}
+            Por {autorEhCasa ? <a href="/a-casa/" class="font-semibold text-tinta underline">{autor}</a> : <span class="font-semibold text-tinta">{autor}</span>}{' · '}
             <time datetime={data.toISOString()}>{dataBR(data)}</time>
             {atualizado && <>{' · atualizado em '}<time datetime={atualizado.toISOString()}>{dataBR(atualizado)}</time></>}
             {` · ${minutos} min de leitura`}
+          </p>
+          <p class="mt-2 text-sm text-tinta-suave">
+            Casa dirigida pelo <a href="/mestre/" class="text-anil underline">Mestre “Abayratan” Jorge Miguel</a>
+            {revisor && <>{' · revisado por '}<span class="font-semibold text-tinta">{revisor}</span>{revisadoEm && ` em ${dataBR(revisadoEm)}`}</>}
+            {' · '}<a href="/politica-editorial/" class="text-anil underline">como escrevemos</a>
           </p>
         </div>
         <Image
@@ -109,6 +119,17 @@ const schema = [
       <div class:list={['order-1 lg:order-2', indice.length >= 3 ? 'lg:col-span-8 lg:col-start-5' : 'lg:col-span-8 lg:col-start-3']}>
         <div class="prose-casa prose-post text-[1.125rem] text-tinta-suave">
           <Content />
+          {faq.length > 0 && (
+            <section aria-labelledby="perguntas-frequentes">
+              <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+              {faq.map((f) => (
+                <>
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </>
+              ))}
+            </section>
+          )}
         </div>
 
         <aside class="mt-16 rounded-3xl bg-noite text-white p-8 md:p-10 on-dark">

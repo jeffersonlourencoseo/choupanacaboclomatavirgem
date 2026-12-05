@@ -113,8 +113,11 @@
     font-family: var(--font-display); font-size: 1.35em; line-height: 1.4; color: var(--color-anil-escuro);
   }
   .prose-post img { border-radius: 1.25rem; width: 100%; height: auto; margin-block: 2em; }
+  .prose-post img[alt^="Cartaz"] { max-width: 26rem; margin-inline: auto; display: block; }
+  .prose-post section h3 { font-size: 1.3rem; }
   .prose-post hr { border: 0; height: 1px; background: var(--color-linha); margin-block: 2.5em; }
   .prose-post table { width: 100%; border-collapse: collapse; font-size: .95em; }
+  @media (max-width: 40rem) { .prose-post table { display: block; overflow-x: auto; } }
   .prose-post th, .prose-post td { border-bottom: 1px solid var(--color-linha); padding: .6em .4em; text-align: left; }
 
   /* Fio fino em anil, lembrando o traço do ponto riscado */

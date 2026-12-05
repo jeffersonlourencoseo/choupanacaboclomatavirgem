@@ -18,6 +18,11 @@ const blog = defineCollection({
       capaAlt: z.string().optional(),
       autor: z.string().default('Choupana do Caboclo Mata Virgem'),
       rascunho: z.boolean().default(false),
+      // Preencher somente depois que a pessoa realmente revisar o texto
+      revisor: z.string().optional(),
+      revisadoEm: z.coerce.date().optional(),
+      // Perguntas frequentes: aparecem no fim do post e nos dados estruturados
+      faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     }),
 });
 
