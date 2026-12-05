@@ -87,8 +87,8 @@ export const site = {
     avaliacoes: 12,
   },
 
-  // Preencher quando criar a propriedade GA4 (ex.: 'G-XXXXXXX'). Vazio = sem script.
-  ga4Id: '',
+  // Propriedade GA4 "Choupana do Caboclo Mata Virgem - Site". Vazio = sem script.
+  ga4Id: 'G-6VDS735LSJ',
 } as const;
 
 export const whatsappLink = () =>

@@ -56,4 +56,4 @@ Title e description no tamanho certo, canonical, Open Graph e Twitter Card, sche
 4. **Doações**: confirmadas pela descrição do Perfil no Google.
 5. **Textos doutrinários** (linhas, Raiz de Guiné, Caboclo Mata Virgem como caboclo de Oxóssi): pedir para o Mestre “Abayratan” Jorge Miguel revisar.
 6. **Facebook**: `facebook.com/ordem.jurema` (o nome da página bate, mas confirmar).
-7. **GA4**: preencher `ga4Id` quando criar a propriedade.
+7. **GA4**: instalado (`G-6VDS735LSJ`).
