@@ -21,7 +21,7 @@ faq:
 
 A consulta espiritual na Umbanda é a conversa com uma entidade incorporada em um médium, durante a gira, para quem busca orientação e fortalecimento na fé. Na Choupana do Caboclo Mata Virgem, em Lagoinha, Nova Iguaçu, ela acontece nas giras abertas e é **gratuita**.
 
-Este guia explica o que esperar, quem atende, como se preparar e quais cuidados ajudam a reconhecer um atendimento sério.
+Se você está começando agora, vale ler antes [o que é Umbanda](/blog/o-que-e-umbanda/) e [quem são os Caboclos](/blog/caboclos-na-umbanda/). Este guia explica o que esperar, quem atende, como se preparar e quais cuidados ajudam a reconhecer um atendimento sério.
 
 ## A consulta na Choupana em resumo
 

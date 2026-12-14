@@ -63,6 +63,8 @@ Você pode ouvir o [ponto do Caboclo Mata Virgem e o ponto de Oxóssi](/videos/)
 
 ## Quem são os Caboclos na Umbanda
 
+O guia completo está em [Caboclos na Umbanda](/blog/caboclos-na-umbanda/). Aqui vai o essencial para entender o Caboclo Mata Virgem.
+
 Para Matta e Silva, os espíritos que militam na Umbanda se apresentam em três formas, que simbolizam três virtudes (p. 114):
 
 - **Crianças:** o princípio, o nascer;
@@ -81,7 +83,7 @@ Andrade Júnior acrescenta que, em diferentes religiões afro-brasileiras, tamb�
 
 ## Nem todo Caboclo é de Oxóssi
 
-É comum ouvir que "linha de Caboclos" e "linha de Oxóssi" são a mesma coisa. Na doutrina de Matta e Silva, não são. Cinco das sete vibrações ordenam espíritos na forma de Caboclos (p. 93):
+É comum ouvir que "linha de Caboclos" e "linha de Oxóssi" são a mesma coisa. Na doutrina de Matta e Silva, não são. Cinco das sete vibrações ordenam espíritos na forma de Caboclos (p. 94-96):
 
 | Linha ou vibração | Forma em que os espíritos se apresentam |
 | --- | --- |

@@ -21,7 +21,7 @@ faq:
 
 Gira é o nome dado à sessão de Umbanda em que a corrente de médiuns se reúne para os trabalhos espirituais. Há cantos, defumação, firmeza e, nas giras abertas, atendimento ao público pelas entidades. Na Choupana do Caboclo Mata Virgem, em Nova Iguaçu, elas acontecem de 14 em 14 dias, a partir das 18h, e a entrada é gratuita.
 
-Não existe um único ritual válido para toda a Umbanda. Como a Choupana segue a Umbanda de Raiz de Guiné, este guia apresenta o ritual descrito por W. W. da Matta e Silva e indica onde há outras visões.
+Quem quer a visão geral da religião pode começar por [o que é Umbanda](/blog/o-que-e-umbanda/). Não existe um único ritual válido para toda a Umbanda. Como a Choupana segue a Umbanda de Raiz de Guiné, este guia apresenta o ritual descrito por W. W. da Matta e Silva e indica onde há outras visões.
 
 ## A gira na Choupana em resumo
 

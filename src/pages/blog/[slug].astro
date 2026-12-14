@@ -34,6 +34,7 @@ const relacionados = todos
   .slice(0, 3);
 
 const autorEhCasa = autor === site.nome;
+const autorEhMestre = autor === site.mestre.nome;
 const schema = [
   {
     '@type': 'BlogPosting',
@@ -48,7 +49,7 @@ const schema = [
     articleSection: categoria,
     wordCount: (post.body ?? '').split(/\s+/).filter(Boolean).length,
     image: new URL(og.src, site.url).href,
-    author: autorEhCasa ? { '@id': `${site.url}/#templo` } : { '@type': 'Person', name: autor },
+    author: autorEhCasa ? { '@id': `${site.url}/#templo` } : autorEhMestre ? { '@id': `${site.url}/#mestre` } : { '@type': 'Person', name: autor },
     publisher: { '@id': `${site.url}/#templo` },
     isPartOf: { '@id': `${site.url}/blog/#blog` },
   },
@@ -82,13 +83,13 @@ const schema = [
           <h1 class="mt-4 text-[2.4rem] sm:text-5xl md:text-6xl text-anil-escuro">{titulo}</h1>
           <p class="mt-6 text-lg md:text-xl text-tinta-suave max-w-3xl">{descricao}</p>
           <p class="mt-6 text-sm text-tinta-suave">
-            Por {autorEhCasa ? <a href="/a-casa/" class="font-semibold text-tinta underline">{autor}</a> : <span class="font-semibold text-tinta">{autor}</span>}{' · '}
+            Por {autorEhCasa ? <a href="/a-casa/" class="font-semibold text-tinta underline">{autor}</a> : autorEhMestre ? <a href="/mestre/" class="font-semibold text-tinta underline" rel="author">{autor}</a> : <span class="font-semibold text-tinta">{autor}</span>}{' · '}
             <time datetime={data.toISOString()}>{dataBR(data)}</time>
             {atualizado && <>{' · atualizado em '}<time datetime={atualizado.toISOString()}>{dataBR(atualizado)}</time></>}
             {` · ${minutos} min de leitura`}
           </p>
           <p class="mt-2 text-sm text-tinta-suave">
-            Casa dirigida pelo <a href="/mestre/" class="text-anil underline">Mestre “Abayratan” Jorge Miguel</a>
+            {autorEhMestre ? <>Dirigente da <a href="/a-casa/" class="text-anil underline">Choupana do Caboclo Mata Virgem</a></> : <>Casa dirigida pelo <a href="/mestre/" class="text-anil underline">Mestre “Abayratan” Jorge Miguel</a></>}
             {revisor && <>{' · revisado por '}<span class="font-semibold text-tinta">{revisor}</span>{revisadoEm && ` em ${dataBR(revisadoEm)}`}</>}
             {' · '}<a href="/politica-editorial/" class="text-anil underline">como escrevemos</a>
           </p>
