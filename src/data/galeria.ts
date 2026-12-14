@@ -28,6 +28,9 @@ import samambaiaVaso from '../assets/fotos/samambaia-vaso.jpg';
 import muroPlanta from '../assets/fotos/muro-ponto-riscado-planta.jpg';
 import casinha from '../assets/fotos/casinha-do-terreiro-noite.jpg';
 import pontoMuroB from '../assets/fotos/ponto-riscado-muro-b.jpg';
+import salaoAssist from '../assets/fotos/salao-assistencia.jpg';
+import congaAreia from '../assets/fotos/conga-giro-areia.jpg';
+import salaoPortas from '../assets/fotos/salao-cadeiras-portas.jpg';
 
 // Cartazes dos ensinamentos da Raiz de Guiné (assinados pela Choupana)
 import orixala from '../assets/fotos/cartazes/orixala.jpg';
@@ -53,8 +56,8 @@ import ervasOgum from '../assets/fotos/cartazes/ervas-ogum.jpg';
 import ervasYemanja from '../assets/fotos/cartazes/ervas-yemanja.jpg';
 import ervasExu from '../assets/fotos/cartazes/ervas-exu.jpg';
 
-// Formato na grade: 'grande' (8 de 12 colunas), 'alta' (4 colunas, vertical) ou 'meia' (6 colunas)
-export type Formato = 'grande' | 'alta' | 'meia';
+// Formato na grade: 'grande' (8 de 12 colunas), 'alta' (4 colunas, vertical), 'meia' (6 colunas) ou 'larga' (linha inteira)
+export type Formato = 'grande' | 'alta' | 'meia' | 'larga';
 export interface Foto { src: ImageMetadata; titulo: string; alt: string; formato: Formato }
 
 // Para adicionar uma foto: coloque o arquivo em src/assets/fotos/, importe acima e inclua na lista.
@@ -86,6 +89,9 @@ export const fotos: Foto[] = [
   { src: muroPlanta, formato: 'grande', titulo: 'O muro e o ponto riscado', alt: 'Muro da Choupana com o ponto riscado em triângulo, as letras T.U.O e uma palmeira-ponytail em primeiro plano' },
   { src: casinha, formato: 'meia', titulo: 'O fundo do terreiro à noite', alt: 'Pequena construção no fundo do terreiro à noite, com a porta aberta iluminada em vermelho e branco' },
   { src: pontoMuroB, formato: 'meia', titulo: 'O nome da casa na parede', alt: 'Parede da casa com o ponto riscado e o nome Choupana do Caboclo Mata Virgem pintado em azul' },
+  { src: salaoAssist, formato: 'meia', titulo: 'O salão e a assistência', alt: 'Salão da Choupana com cadeiras brancas, espadas-de-são-jorge em floreiras e as portas de vidro ao fundo' },
+  { src: congaAreia, formato: 'meia', titulo: 'O terreiro de areia', alt: 'Terreiro de areia da Choupana diante do congá, com o altar ao fundo, a cruz iluminada em roxo e espadas-de-são-jorge em primeiro plano' },
+  { src: salaoPortas, formato: 'larga', titulo: 'O salão e as portas de vidro', alt: 'Salão da Choupana com cadeiras brancas dispostas ao lado das espadas-de-são-jorge, quadros na parede e as portas de vidro abertas para o quintal' },
 ];
 
 // Cartazes verticais: aparecem inteiros (sem corte) na seção "Ensinamentos" da galeria.

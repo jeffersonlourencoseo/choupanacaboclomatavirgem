@@ -18,6 +18,14 @@ export interface Video {
 
 export const videos: Video[] = [
   {
+    id: 'o-conga-da-choupana',
+    categoria: 'A casa',
+    titulo: 'O congá da Choupana',
+    descricao: 'Registro em vídeo, feito na casa, do congá com o altar, a cruz e as velas, e do salão de chão de areia onde acontecem as giras.',
+    duracao: 304.4,
+    data: '2026-12-12',
+  },
+  {
     id: 'ponto-caboclo-mata-virgem',
     categoria: 'Ponto cantado',
     titulo: 'Ponto do Caboclo Mata Virgem',
