@@ -125,10 +125,6 @@ Nas giras abertas, o passe e a [consulta com as entidades](/blog/consulta-espiri
 
 Okê, Caboclo!
 
-## Como este texto foi feito
-
-A pesquisa se apoia nas obras e estudos listados abaixo, todos com página conferida. A pesquisa e a redação contam com apoio de ferramentas de inteligência artificial, como explicamos na [política editorial](/politica-editorial/). Se você achar um erro, avise pelo [contato](/contato/) que a gente corrige.
-
 ## Fontes
 
 - ANDRADE JÚNIOR, Lourival. [Os caboclos nas religiões afro-brasileiras: hibridação e permanência](https://periodicos.ufrn.br/mneme/article/download/7109/5556/19428). *Mneme*, Caicó, v. 15, n. 34, p. 224-240, jan./jun. 2014.

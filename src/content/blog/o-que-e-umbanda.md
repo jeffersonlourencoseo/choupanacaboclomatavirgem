@@ -185,10 +185,6 @@ A [Choupana](/a-casa/) é um templo de Umbanda de Raiz de Guiné, filiado ao Tem
 
 As [giras abertas](/giras/#calendario) acontecem de 14 em 14 dias, a partir das 18h, na R. Mercúrio, 70, em Lagoinha, Nova Iguaçu (RJ). A entrada é gratuita, e o passe e a consulta com as entidades também. Não precisa ser umbandista: basta chegar com respeito e, de preferência, de roupa clara. Se for sua primeira vez, leia antes o [guia da primeira visita](/primeira-visita/).
 
-## Como este texto foi feito
-
-A pesquisa se apoia nas obras e estudos listados abaixo, todos com página conferida. A pesquisa e a redação contam com apoio de ferramentas de inteligência artificial, como explicamos na [política editorial](/politica-editorial/). Se você achar um erro, avise pelo [contato](/contato/) que a gente corrige.
-
 ## Fontes
 
 - MATTA E SILVA, W. W. da. *Umbanda de Todos Nós*. 4. ed. Rio de Janeiro: Freitas Bastos, 1974. p. 10, 32-35, 41, 53-54, 59, 68, 94-96, 114, 125-126, 136, 164, 178, 186 e 206. [Versão digitalizada no Internet Archive](https://archive.org/details/umbandadetodosnos).
