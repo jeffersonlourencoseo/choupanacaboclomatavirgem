@@ -16,6 +16,7 @@ npm run build    # gera dist/
 - `/a-casa/` história, regente, mestre da casa e vertente
 - `/giras/` dia, horário, linhas e doações (com FAQ)
 - `/primeira-visita/` passo a passo (com FAQ)
+- `/galeria/` fotos, `/videos/` vídeos e `/cartazes/` cartazes dos ensinamentos (seções separadas)
 - `/tour-virtual/` tour 360°, com 12 cenas em `public/tour/`
 - `/contato/` como chegar
 - `/privacidade/`
@@ -36,7 +37,7 @@ Datas para confirmar com a casa: 06/02/2027 (sábado de Carnaval), 01/05/2027 (D
 
 ## Galeria
 
-`/galeria/`, com as fotos estáticas da casa (pasta `fotos 11.11`) e ampliação com setas, teclado e deslizar. Para adicionar uma foto: coloque em `src/assets/fotos/` e inclua uma linha em `src/data/galeria.ts`.
+`/galeria/`, com as fotos da casa (pasta `fotos 11.11` e gira de 19/12 em `src/assets/fotos/gira-19-12/`; formato `retrato` = 3 por linha). Os cartazes ficam em `/cartazes/`, lidos de `cartazes` em `src/data/galeria.ts` e ampliação com setas, teclado e deslizar. Para adicionar uma foto: coloque em `src/assets/fotos/` e inclua uma linha em `src/data/galeria.ts`.
 
 ## Vídeos
 

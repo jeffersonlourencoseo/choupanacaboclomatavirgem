@@ -13,6 +13,7 @@ const paginas: [string, string, string][] = [
   ['Primeira visita', '/primeira-visita/', 'passo a passo para quem vai a um terreiro pela primeira vez'],
   ['Tour 360°', '/tour-virtual/', '12 ambientes da casa em fotos 360°, de dia e à noite'],
   ['Galeria', '/galeria/', 'fotos do congá, do terreiro, da assistência e do salão'],
+  ['Cartazes', '/cartazes/', 'cartazes dos ensinamentos da Raiz de Guiné: Orixás, Exu, ervas, grafia e chakras'],
   ['Vídeos', '/videos/', 'pontos cantados (Caboclo Mata Virgem, Oxóssi, Exu Maré, Povo de Carangola, "Aonde bate a cachoeira"), um vídeo sobre a casa e um sobre o ponto cantado segundo Mestre Yapacany (W. W. da Matta e Silva)'],
   ['Blog', '/blog/', 'textos semanais sobre Umbanda, entidades, giras, ervas e notícias da casa (RSS em /rss.xml)'],
   ['Como chegar', '/contato/', 'endereço, mapa, WhatsApp e redes sociais'],

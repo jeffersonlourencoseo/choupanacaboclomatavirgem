@@ -107,6 +107,7 @@ export const nav = [
   { href: '/tour-virtual/', label: 'Tour 360°' },
   { href: '/galeria/', label: 'Fotos' },
   { href: '/videos/', label: 'Vídeos' },
+  { href: '/cartazes/', label: 'Cartazes' },
   { href: '/blog/', label: 'Blog' },
   { href: '/contato/', label: 'Como chegar' },
 ];
